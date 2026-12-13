@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+	<AddIn Type="Application">
+		<Name>PaksPlugin</Name>
+		<Assembly>PaksPlugin\PaksPlugin.dll</Assembly>
+		<AddInId>74A81C09-EFFC-4832-A8E0-A909F91F0A63</AddInId>
+		<FullClassName>PaksPlugin.PaksPluginCommand</FullClassName>
+		<VendorId>PAKS</VendorId>
+		<VendorDescription>PaksPlugin</VendorDescription>
+	</AddIn>
+</RevitAddIns>

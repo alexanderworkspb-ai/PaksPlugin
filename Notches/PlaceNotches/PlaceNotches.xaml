@@ -1,0 +1,42 @@
+﻿<Window x:Class="PaksPlugin.PlaceNotchesWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Разместить засечки" 
+        Width="450"
+        SizeToContent="Height" 
+        WindowStartupLocation="CenterScreen" 
+        ResizeMode="NoResize"
+        Topmost="True">
+
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="50"/>
+            <!-- Заменили * на Auto для корректного обжатия -->
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Размещение на стенах -->
+        <CheckBox x:Name="ChkPlaceOnWalls" Content="Засечки на стенах:" Grid.Row="0" Grid.Column="0" VerticalAlignment="Center"/>
+        <ComboBox x:Name="CmbWallNotchFamily" IsEnabled="{Binding IsChecked, ElementName=ChkPlaceOnWalls}" Grid.Row="0" Grid.Column="1" VerticalAlignment="Center" Margin="5"/>
+
+        <!-- Размещение на колоннах -->
+        <CheckBox x:Name="ChkPlaceOnColumns" Content="Засечки на колоннах:" Grid.Row="1" Grid.Column="0" VerticalAlignment="Center"/>
+        <ComboBox x:Name="CmbColumnNotchFamily" IsEnabled="{Binding IsChecked, ElementName=ChkPlaceOnColumns}" Grid.Row="1" Grid.Column="1" Margin="5"/>
+
+        <TextBlock x:Name="LblMinSegmentLength" Text="Минимальная длина сегмента:" Grid.Row="2" Grid.Column="0" VerticalAlignment="Center"/>
+        <TextBox x:Name="TxtMinSegmentLength" Text="1000.00" Grid.Row="2" Grid.Column="1" Margin="5"/>
+
+        <TextBlock Text="Дистанция объединения:" Grid.Row="3" Grid.Column="0" VerticalAlignment="Center"/>
+        <TextBox x:Name="TxtMergeDistance" Text="700.00" Grid.Row="3" Grid.Column="1" Margin="5"/>
+
+        <Button x:Name="BtnSave" Content="ОК" Grid.Row="4" Grid.Column="0" Width="100" Height="30" VerticalAlignment="Bottom" HorizontalAlignment="Left" Click="BtnSave_Click"/>
+    </Grid>
+</Window>
+

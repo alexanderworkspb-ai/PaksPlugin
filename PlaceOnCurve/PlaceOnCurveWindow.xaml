@@ -1,0 +1,32 @@
+﻿<Window x:Class="PaksPlugin.PlaceOnCurveWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="УГО по траектории" 
+        Width="450"
+        SizeToContent="Height"
+        WindowStartupLocation="CenterScreen" 
+        ResizeMode="NoResize">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="50"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <TextBlock Text="Семейство аннотации:" Grid.Row="0" Grid.Column="0" VerticalAlignment="Center"/>
+        <ComboBox Name="cmbSymbols" Grid.Row="0" Grid.Column="1" DisplayMemberPath="Name" Margin="5"/>
+
+        <TextBlock Text="Шаг расстановки (мм):" Grid.Row="1" Grid.Column="0" VerticalAlignment="Center"/>
+        <TextBox Name="txtStep" Grid.Row="1" Grid.Column="1" Text="1000.00" Margin="5"/>
+
+        <TextBlock Text="Название УГО:" Grid.Row="2" Grid.Column="0" VerticalAlignment="Center"/>
+        <TextBox Name="txtGroupName" Grid.Row="2" Grid.Column="1" Margin="5"/>
+
+        <Button Content="ОК" Grid.Row="3" Grid.Column="0" Width="100" Height="30" VerticalAlignment="Bottom" HorizontalAlignment="Left" Click="BtnOk_Click"/>
+    </Grid>
+</Window>
